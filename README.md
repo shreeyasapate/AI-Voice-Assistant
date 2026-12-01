@@ -68,6 +68,15 @@ Allow microphone permission when prompted.
 
 ---
 
+
+### AI Voice Assistant Interface – 1
+![AI Voice Assistant Interface 1](AI%20Voice%20Assistant%20Interface%20%E2%80%93%201.png)
+
+### AI Voice Assistant Interface – 2
+![AI Voice Assistant Interface 2]
+(AI%20Voice%20Assistant%20Interface%20%E2%80%93%202.png)
+
+---
 ## Usage
 
 1. Open the application in your browser.
