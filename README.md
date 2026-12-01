@@ -70,11 +70,11 @@ Allow microphone permission when prompted.
 
 
 ### AI Voice Assistant Interface – 1
-![AI Voice Assistant Interface 1](AI%20Voice%20Assistant%20Interface%20%E2%80%93%201.png)
+![AI Voice Assistant Interface 1]("C:/Users/ADMIN/OneDrive/Documents/Desktop/Ai-Voice -Assistant'/AI Voice Assistant Interface – 1.jpg")
 
 ### AI Voice Assistant Interface – 2
 ![AI Voice Assistant Interface 2]
-(AI%20Voice%20Assistant%20Interface%20%E2%80%93%202.png)
+("C:/Users/ADMIN/OneDrive/Documents/Desktop/Ai-Voice -Assistant'/AI Voice Assistant Interface – 2.jpg")
 
 ---
 ## Usage
